@@ -1,0 +1,19 @@
+{
+    /* Home -> Beginning of Line, Shift+Home -> Select to Beginning of Line */
+    "\UF729"  = moveToBeginningOfLine:;
+    "$\UF729" = moveToBeginningOfLineAndModifySelection:;
+    "^\UF729" = moveToBeginningOfDocument:;
+    "^$\UF729" = moveToBeginningOfDocumentAndModifySelection:;
+
+    /* End -> End of Line, Shift+End -> Select to End of Line */
+    "\UF72B"  = moveToEndOfLine:;
+    "$\UF72B" = moveToEndOfLineAndModifySelection:;
+    "^\UF72B" = moveToEndOfDocument:;
+    "^$\UF72B" = moveToEndOfDocumentAndModifySelection:;
+
+    /* Page Up / Page Down -> Move cursor + scroll */
+    "\UF72C"  = pageUp:;
+    "$\UF72C" = pageUpAndModifySelection:;
+    "\UF72D"  = pageDown:;
+    "$\UF72D" = pageDownAndModifySelection:;
+}
