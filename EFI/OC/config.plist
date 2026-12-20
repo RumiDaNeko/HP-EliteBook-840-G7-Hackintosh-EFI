@@ -1258,7 +1258,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-btleadv -btleadvlocalkeys -btleadvirklist -itlawdlamsdurx itlawdlintcoal=2 -itlawdlfakeranging -tgldmic -vi2c-force-polling -no_compat_check -s0ixd3 -s0ixhdapm -s0ixlpssd3 -itlwmlidwake -itlawdlunassoc -s0ixecfilter</string>
+				<string>-itlawdlfakeranging -tgldmic -vi2c-force-polling -no_compat_check -s0ixd3 -s0ixhdapm -s0ixlpssd3 -itlwmlidwake -itlawdlunassoc -s0ixecfilter</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==
