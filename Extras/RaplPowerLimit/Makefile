@@ -1,5 +1,5 @@
 NAME	:= RaplPowerLimit
-VERSION	:= 1.0.0
+VERSION	:= 1.1.0
 ROOT	:= $(CURDIR)
 SDK	:= $(ROOT)/MacKernelSDK
 BUILD	:= $(ROOT)/build

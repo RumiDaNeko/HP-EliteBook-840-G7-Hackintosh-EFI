@@ -1127,7 +1127,7 @@
 				<key>BundlePath</key>
 				<string>RaplPowerLimit.kext</string>
 				<key>Comment</key>
-				<string>RAPL PL1=28W PL2=40W Tau=28s</string>
+				<string>RAPL AC-only PL1=25W PL2=70W Tau=28s</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -1478,7 +1478,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-itlawdlfakeranging -tgldmic -vi2c-force-polling -no_compat_check -s0ixd3 -s0ixhdapm -s0ixlpssd3 -itlwmlidwake -itlawdlunassoc -s0ixecfilter rtcfx_exclude=0E-FF rapl_pl1=25 rapl_pl2=30</string>
+				<string>-itlawdlfakeranging -tgldmic -vi2c-force-polling -no_compat_check -s0ixd3 -s0ixhdapm -s0ixlpssd3 -itlwmlidwake -itlawdlunassoc -s0ixecfilter rtcfx_exclude=0E-FF rapl_pl1=25 rapl_pl2=70</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==
