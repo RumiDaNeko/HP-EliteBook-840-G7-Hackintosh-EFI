@@ -78,6 +78,14 @@
 				<key>Path</key>
 				<string>SSDT-LIDWAKE.aml</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>HP EliteBook 840 G7 brightness keys (_Q86/_Q87 -&gt; DD02 for BrightnessKeys.kext)</string>
+				<key>Enabled</key>
+				<true/>
+				<key>Path</key>
+				<string>SSDT-BRTK.aml</string>
+			</dict>
 		</array>
 		<key>Delete</key>
 		<array/>
@@ -119,6 +127,84 @@
 				<integer>0</integer>
 				<key>TableSignature</key>
 				<data>
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>Rename _Q86 to XQ86 (HP Brightness Up)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				X1E4NgA=
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				</data>
+				<key>Replace</key>
+				<data>
+				WFE4NgA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				RFNEVA==
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>Rename _Q87 to XQ87 (HP Brightness Down)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				X1E4NwA=
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				</data>
+				<key>Replace</key>
+				<data>
+				WFE4NwA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				RFNEVA==
 				</data>
 			</dict>
 		</array>
@@ -218,6 +304,10 @@
 				AQAAAA==
 				</data>
 				<key>enable-hdmi20</key>
+				<data>
+				AQAAAA==
+				</data>
+				<key>force-online</key>
 				<data>
 				AQAAAA==
 				</data>
@@ -892,6 +982,24 @@
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>VirtualT2.kext</string>
+				<key>Comment</key>
+				<string>VirtualT2 v0.5.1 (TPM 2.0 Vault + Hidden iBridge NCM + ACM bridge)</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/VirtualT2</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
 		</array>
 		<key>Block</key>
 		<array>
@@ -974,7 +1082,7 @@
 			<key>ProvideCurrentCpuInfo</key>
 			<false/>
 			<key>SetApfsTrimTimeout</key>
-			<integer>-1</integer>
+			<integer>0</integer>
 			<key>ThirdPartyDrives</key>
 			<false/>
 			<key>XhciPortLimit</key>
@@ -1027,12 +1135,12 @@
 			<key>TakeoffDelay</key>
 			<integer>0</integer>
 			<key>Timeout</key>
-			<integer>3</integer>
+			<integer>1</integer>
 		</dict>
 		<key>Debug</key>
 		<dict>
 			<key>AppleDebug</key>
-			<true/>
+			<false/>
 			<key>ApplePanic</key>
 			<true/>
 			<key>DisableWatchDog</key>
@@ -1046,7 +1154,7 @@
 			<key>SysReport</key>
 			<false/>
 			<key>Target</key>
-			<integer>67</integer>
+			<integer>3</integer>
 		</dict>
 		<key>Entries</key>
 		<array/>
@@ -1150,7 +1258,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>keepsyms=1 -igfxblt -btleadv -btleadvlocalkeys -btleadvirklist -itlawdlamsdurx itlawdlintcoal=2 -itlawdlfakeranging -tgldmic -vi2c-force-polling -no_compat_check -s0ixd3 -s0ixhdapm -s0ixlpssd3 igfxonln=1 -itlwmlidwake -itlawdlunassoc</string>
+				<string>-btleadv -btleadvlocalkeys -btleadvirklist -itlawdlamsdurx itlawdlintcoal=2 -itlawdlfakeranging -tgldmic -vi2c-force-polling -no_compat_check -s0ixd3 -s0ixhdapm -s0ixlpssd3 -itlwmlidwake -itlawdlunassoc -s0ixecfilter</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==
